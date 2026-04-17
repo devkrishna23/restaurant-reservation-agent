@@ -1,0 +1,787 @@
+[
+  {
+    "id": 1,
+    "name": "The Grand Chinese",
+    "cuisine": "Chinese",
+    "location": "Mylapore",
+    "capacity": 82,
+    "price_range": "budget",
+    "rating": 3.3,
+    "reservations": []
+  },
+  {
+    "id": 2,
+    "name": "Royal Chinese",
+    "cuisine": "Chinese",
+    "location": "OMR",
+    "capacity": 28,
+    "price_range": "budget",
+    "rating": 3.2,
+    "reservations": []
+  },
+  {
+    "id": 3,
+    "name": "The Grand Mexican",
+    "cuisine": "Mexican",
+    "location": "Velachery",
+    "capacity": 127,
+    "price_range": "budget",
+    "rating": 3.9,
+    "reservations": []
+  },
+  {
+    "id": 4,
+    "name": "The Grand Japanese",
+    "cuisine": "Japanese",
+    "location": "Adyar",
+    "capacity": 128,
+    "price_range": "mid-range",
+    "rating": 3.6,
+    "reservations": []
+  },
+  {
+    "id": 5,
+    "name": "Urban Mexican",
+    "cuisine": "Mexican",
+    "location": "T. Nagar",
+    "capacity": 43,
+    "price_range": "mid-range",
+    "rating": 3.2,
+    "reservations": []
+  },
+  {
+    "id": 6,
+    "name": "Spice Thai",
+    "cuisine": "Thai",
+    "location": "Anna Nagar",
+    "capacity": 137,
+    "price_range": "premium",
+    "rating": 3.2,
+    "reservations": [
+      {
+        "customer_name": "Anushka",
+        "date": "2026-04-21",
+        "time": "22:00",
+        "party_size": 89
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Royal American",
+    "cuisine": "American",
+    "location": "Mylapore",
+    "capacity": 112,
+    "price_range": "premium",
+    "rating": 3.4,
+    "reservations": []
+  },
+  {
+    "id": 8,
+    "name": "The Grand Chinese",
+    "cuisine": "Chinese",
+    "location": "Velachery",
+    "capacity": 94,
+    "price_range": "budget",
+    "rating": 4.7,
+    "reservations": []
+  },
+  {
+    "id": 9,
+    "name": "Classic Chinese",
+    "cuisine": "Chinese",
+    "location": "Mylapore",
+    "capacity": 136,
+    "price_range": "premium",
+    "rating": 4.7,
+    "reservations": []
+  },
+  {
+    "id": 10,
+    "name": "Urban Italian",
+    "cuisine": "Italian",
+    "location": "Nungambakkam",
+    "capacity": 73,
+    "price_range": "premium",
+    "rating": 3.5,
+    "reservations": []
+  },
+  {
+    "id": 11,
+    "name": "Golden Chinese",
+    "cuisine": "Chinese",
+    "location": "Velachery",
+    "capacity": 61,
+    "price_range": "mid-range",
+    "rating": 3.8,
+    "reservations": []
+  },
+  {
+    "id": 12,
+    "name": "Urban Mexican",
+    "cuisine": "Mexican",
+    "location": "Anna Nagar",
+    "capacity": 78,
+    "price_range": "budget",
+    "rating": 4.6,
+    "reservations": []
+  },
+  {
+    "id": 13,
+    "name": "Spice American",
+    "cuisine": "American",
+    "location": "T. Nagar",
+    "capacity": 74,
+    "price_range": "premium",
+    "rating": 4.8,
+    "reservations": []
+  },
+  {
+    "id": 14,
+    "name": "Little Thai",
+    "cuisine": "Thai",
+    "location": "Egmore",
+    "capacity": 121,
+    "price_range": "premium",
+    "rating": 3.9,
+    "reservations": []
+  },
+  {
+    "id": 15,
+    "name": "Golden Japanese",
+    "cuisine": "Japanese",
+    "location": "Velachery",
+    "capacity": 87,
+    "price_range": "premium",
+    "rating": 4.2,
+    "reservations": []
+  },
+  {
+    "id": 16,
+    "name": "Urban American",
+    "cuisine": "American",
+    "location": "Velachery",
+    "capacity": 55,
+    "price_range": "premium",
+    "rating": 4.0,
+    "reservations": []
+  },
+  {
+    "id": 17,
+    "name": "Royal Indian",
+    "cuisine": "Indian",
+    "location": "Adyar",
+    "capacity": 60,
+    "price_range": "premium",
+    "rating": 3.8,
+    "reservations": []
+  },
+  {
+    "id": 18,
+    "name": "Classic Chinese",
+    "cuisine": "Chinese",
+    "location": "OMR",
+    "capacity": 139,
+    "price_range": "premium",
+    "rating": 3.5,
+    "reservations": []
+  },
+  {
+    "id": 19,
+    "name": "Royal Indian",
+    "cuisine": "Indian",
+    "location": "Mylapore",
+    "capacity": 107,
+    "price_range": "budget",
+    "rating": 3.6,
+    "reservations": []
+  },
+  {
+    "id": 20,
+    "name": "House of Flavor Italian",
+    "cuisine": "Italian",
+    "location": "Anna Nagar",
+    "capacity": 87,
+    "price_range": "premium",
+    "rating": 4.5,
+    "reservations": []
+  },
+  {
+    "id": 21,
+    "name": "Spice Chinese",
+    "cuisine": "Chinese",
+    "location": "Velachery",
+    "capacity": 59,
+    "price_range": "mid-range",
+    "rating": 4.5,
+    "reservations": []
+  },
+  {
+    "id": 22,
+    "name": "Urban Indian",
+    "cuisine": "Indian",
+    "location": "Egmore",
+    "capacity": 24,
+    "price_range": "budget",
+    "rating": 4.9,
+    "reservations": []
+  },
+  {
+    "id": 23,
+    "name": "Little Japanese",
+    "cuisine": "Japanese",
+    "location": "Anna Nagar",
+    "capacity": 81,
+    "price_range": "premium",
+    "rating": 4.9,
+    "reservations": []
+  },
+  {
+    "id": 24,
+    "name": "House of Flavor Chinese",
+    "cuisine": "Chinese",
+    "location": "T. Nagar",
+    "capacity": 52,
+    "price_range": "budget",
+    "rating": 4.3,
+    "reservations": []
+  },
+  {
+    "id": 25,
+    "name": "Spice Italian",
+    "cuisine": "Italian",
+    "location": "OMR",
+    "capacity": 74,
+    "price_range": "premium",
+    "rating": 4.5,
+    "reservations": []
+  },
+  {
+    "id": 26,
+    "name": "Spice Mexican",
+    "cuisine": "Mexican",
+    "location": "OMR",
+    "capacity": 115,
+    "price_range": "mid-range",
+    "rating": 4.8,
+    "reservations": []
+  },
+  {
+    "id": 27,
+    "name": "Royal Korean",
+    "cuisine": "Korean",
+    "location": "Velachery",
+    "capacity": 77,
+    "price_range": "budget",
+    "rating": 3.7,
+    "reservations": []
+  },
+  {
+    "id": 28,
+    "name": "Little Mexican",
+    "cuisine": "Mexican",
+    "location": "Anna Nagar",
+    "capacity": 38,
+    "price_range": "premium",
+    "rating": 4.3,
+    "reservations": []
+  },
+  {
+    "id": 29,
+    "name": "Royal Mexican",
+    "cuisine": "Mexican",
+    "location": "Anna Nagar",
+    "capacity": 104,
+    "price_range": "budget",
+    "rating": 4.0,
+    "reservations": []
+  },
+  {
+    "id": 30,
+    "name": "House of Flavor Japanese",
+    "cuisine": "Japanese",
+    "location": "Velachery",
+    "capacity": 53,
+    "price_range": "premium",
+    "rating": 4.9,
+    "reservations": []
+  },
+  {
+    "id": 31,
+    "name": "Little Korean",
+    "cuisine": "Korean",
+    "location": "Egmore",
+    "capacity": 124,
+    "price_range": "budget",
+    "rating": 3.2,
+    "reservations": []
+  },
+  {
+    "id": 32,
+    "name": "Urban American",
+    "cuisine": "American",
+    "location": "OMR",
+    "capacity": 125,
+    "price_range": "mid-range",
+    "rating": 4.7,
+    "reservations": []
+  },
+  {
+    "id": 33,
+    "name": "Royal Indian",
+    "cuisine": "Indian",
+    "location": "Anna Nagar",
+    "capacity": 123,
+    "price_range": "premium",
+    "rating": 3.7,
+    "reservations": []
+  },
+  {
+    "id": 34,
+    "name": "Little Chinese",
+    "cuisine": "Chinese",
+    "location": "Velachery",
+    "capacity": 68,
+    "price_range": "premium",
+    "rating": 3.9,
+    "reservations": []
+  },
+  {
+    "id": 35,
+    "name": "Golden American",
+    "cuisine": "American",
+    "location": "Mylapore",
+    "capacity": 138,
+    "price_range": "budget",
+    "rating": 4.7,
+    "reservations": []
+  },
+  {
+    "id": 36,
+    "name": "House of Flavor Chinese",
+    "cuisine": "Chinese",
+    "location": "T. Nagar",
+    "capacity": 32,
+    "price_range": "premium",
+    "rating": 5.0,
+    "reservations": [
+      {
+        "customer_name": "John",
+        "date": "2026-04-21",
+        "time": "19:00",
+        "party_size": 2
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Royal Indian",
+    "cuisine": "Indian",
+    "location": "Velachery",
+    "capacity": 62,
+    "price_range": "mid-range",
+    "rating": 4.0,
+    "reservations": []
+  },
+  {
+    "id": 38,
+    "name": "Classic Mexican",
+    "cuisine": "Mexican",
+    "location": "Anna Nagar",
+    "capacity": 62,
+    "price_range": "mid-range",
+    "rating": 3.0,
+    "reservations": []
+  },
+  {
+    "id": 39,
+    "name": "Spice American",
+    "cuisine": "American",
+    "location": "Egmore",
+    "capacity": 93,
+    "price_range": "mid-range",
+    "rating": 4.4,
+    "reservations": []
+  },
+  {
+    "id": 40,
+    "name": "Golden Korean",
+    "cuisine": "Korean",
+    "location": "Velachery",
+    "capacity": 95,
+    "price_range": "budget",
+    "rating": 4.9,
+    "reservations": []
+  },
+  {
+    "id": 41,
+    "name": "Urban Indian",
+    "cuisine": "Indian",
+    "location": "Anna Nagar",
+    "capacity": 32,
+    "price_range": "premium",
+    "rating": 4.0,
+    "reservations": []
+  },
+  {
+    "id": 42,
+    "name": "The Grand Italian",
+    "cuisine": "Italian",
+    "location": "T. Nagar",
+    "capacity": 67,
+    "price_range": "budget",
+    "rating": 4.2,
+    "reservations": []
+  },
+  {
+    "id": 43,
+    "name": "Classic Mexican",
+    "cuisine": "Mexican",
+    "location": "T. Nagar",
+    "capacity": 83,
+    "price_range": "premium",
+    "rating": 4.2,
+    "reservations": []
+  },
+  {
+    "id": 44,
+    "name": "Classic Chinese",
+    "cuisine": "Chinese",
+    "location": "Nungambakkam",
+    "capacity": 86,
+    "price_range": "budget",
+    "rating": 4.3,
+    "reservations": []
+  },
+  {
+    "id": 45,
+    "name": "Little Thai",
+    "cuisine": "Thai",
+    "location": "Mylapore",
+    "capacity": 121,
+    "price_range": "budget",
+    "rating": 4.3,
+    "reservations": []
+  },
+  {
+    "id": 46,
+    "name": "House of Flavor Japanese",
+    "cuisine": "Japanese",
+    "location": "Nungambakkam",
+    "capacity": 38,
+    "price_range": "budget",
+    "rating": 3.9,
+    "reservations": []
+  },
+  {
+    "id": 47,
+    "name": "Royal Chinese",
+    "cuisine": "Chinese",
+    "location": "Velachery",
+    "capacity": 149,
+    "price_range": "mid-range",
+    "rating": 3.3,
+    "reservations": []
+  },
+  {
+    "id": 48,
+    "name": "Royal Thai",
+    "cuisine": "Thai",
+    "location": "Velachery",
+    "capacity": 114,
+    "price_range": "mid-range",
+    "rating": 3.3,
+    "reservations": []
+  },
+  {
+    "id": 49,
+    "name": "The Grand Japanese",
+    "cuisine": "Japanese",
+    "location": "Mylapore",
+    "capacity": 46,
+    "price_range": "budget",
+    "rating": 3.5,
+    "reservations": []
+  },
+  {
+    "id": 50,
+    "name": "Golden Chinese",
+    "cuisine": "Chinese",
+    "location": "Mylapore",
+    "capacity": 92,
+    "price_range": "premium",
+    "rating": 3.4,
+    "reservations": []
+  },
+  {
+    "id": 51,
+    "name": "Little Thai",
+    "cuisine": "Thai",
+    "location": "Mylapore",
+    "capacity": 149,
+    "price_range": "mid-range",
+    "rating": 3.5,
+    "reservations": []
+  },
+  {
+    "id": 52,
+    "name": "Royal Indian",
+    "cuisine": "Indian",
+    "location": "OMR",
+    "capacity": 90,
+    "price_range": "budget",
+    "rating": 3.0,
+    "reservations": []
+  },
+  {
+    "id": 53,
+    "name": "Spice Italian",
+    "cuisine": "Italian",
+    "location": "Adyar",
+    "capacity": 133,
+    "price_range": "premium",
+    "rating": 4.4,
+    "reservations": [
+      {
+        "customer_name": "John",
+        "date": "2026-04-21",
+        "time": "19:00",
+        "party_size": 4
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Royal Indian",
+    "cuisine": "Indian",
+    "location": "T. Nagar",
+    "capacity": 58,
+    "price_range": "premium",
+    "rating": 3.1,
+    "reservations": []
+  },
+  {
+    "id": 55,
+    "name": "Golden Thai",
+    "cuisine": "Thai",
+    "location": "OMR",
+    "capacity": 52,
+    "price_range": "budget",
+    "rating": 3.6,
+    "reservations": []
+  },
+  {
+    "id": 56,
+    "name": "Urban Indian",
+    "cuisine": "Indian",
+    "location": "Velachery",
+    "capacity": 83,
+    "price_range": "premium",
+    "rating": 3.2,
+    "reservations": []
+  },
+  {
+    "id": 57,
+    "name": "Golden American",
+    "cuisine": "American",
+    "location": "Velachery",
+    "capacity": 61,
+    "price_range": "budget",
+    "rating": 4.8,
+    "reservations": []
+  },
+  {
+    "id": 58,
+    "name": "Golden Indian",
+    "cuisine": "Indian",
+    "location": "Nungambakkam",
+    "capacity": 125,
+    "price_range": "premium",
+    "rating": 4.7,
+    "reservations": [
+      {
+        "customer_name": "Ajay",
+        "date": "2026-04-21",
+        "time": "17:00",
+        "party_size": 4
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Spice Mexican",
+    "cuisine": "Mexican",
+    "location": "Adyar",
+    "capacity": 47,
+    "price_range": "mid-range",
+    "rating": 4.7,
+    "reservations": []
+  },
+  {
+    "id": 60,
+    "name": "Little Korean",
+    "cuisine": "Korean",
+    "location": "Velachery",
+    "capacity": 137,
+    "price_range": "mid-range",
+    "rating": 3.6,
+    "reservations": []
+  },
+  {
+    "id": 61,
+    "name": "Little Mexican",
+    "cuisine": "Mexican",
+    "location": "Anna Nagar",
+    "capacity": 69,
+    "price_range": "mid-range",
+    "rating": 3.7,
+    "reservations": []
+  },
+  {
+    "id": 62,
+    "name": "Spice Chinese",
+    "cuisine": "Chinese",
+    "location": "Nungambakkam",
+    "capacity": 150,
+    "price_range": "mid-range",
+    "rating": 4.4,
+    "reservations": []
+  },
+  {
+    "id": 63,
+    "name": "The Grand Thai",
+    "cuisine": "Thai",
+    "location": "T. Nagar",
+    "capacity": 86,
+    "price_range": "budget",
+    "rating": 4.2,
+    "reservations": []
+  },
+  {
+    "id": 64,
+    "name": "The Grand Japanese",
+    "cuisine": "Japanese",
+    "location": "T. Nagar",
+    "capacity": 131,
+    "price_range": "mid-range",
+    "rating": 4.5,
+    "reservations": []
+  },
+  {
+    "id": 65,
+    "name": "Classic Thai",
+    "cuisine": "Thai",
+    "location": "T. Nagar",
+    "capacity": 118,
+    "price_range": "premium",
+    "rating": 3.4,
+    "reservations": []
+  },
+  {
+    "id": 66,
+    "name": "Classic Indian",
+    "cuisine": "Indian",
+    "location": "Anna Nagar",
+    "capacity": 70,
+    "price_range": "mid-range",
+    "rating": 3.9,
+    "reservations": []
+  },
+  {
+    "id": 67,
+    "name": "Urban Thai",
+    "cuisine": "Thai",
+    "location": "T. Nagar",
+    "capacity": 96,
+    "price_range": "premium",
+    "rating": 3.6,
+    "reservations": []
+  },
+  {
+    "id": 68,
+    "name": "Urban American",
+    "cuisine": "American",
+    "location": "OMR",
+    "capacity": 95,
+    "price_range": "premium",
+    "rating": 3.3,
+    "reservations": []
+  },
+  {
+    "id": 69,
+    "name": "Classic American",
+    "cuisine": "American",
+    "location": "Adyar",
+    "capacity": 97,
+    "price_range": "mid-range",
+    "rating": 4.1,
+    "reservations": []
+  },
+  {
+    "id": 70,
+    "name": "Spice Indian",
+    "cuisine": "Indian",
+    "location": "Mylapore",
+    "capacity": 73,
+    "price_range": "mid-range",
+    "rating": 4.6,
+    "reservations": []
+  },
+  {
+    "id": 71,
+    "name": "House of Flavor Thai",
+    "cuisine": "Thai",
+    "location": "Egmore",
+    "capacity": 133,
+    "price_range": "premium",
+    "rating": 3.4,
+    "reservations": []
+  },
+  {
+    "id": 72,
+    "name": "Golden Korean",
+    "cuisine": "Korean",
+    "location": "T. Nagar",
+    "capacity": 92,
+    "price_range": "premium",
+    "rating": 4.3,
+    "reservations": []
+  },
+  {
+    "id": 73,
+    "name": "Royal Thai",
+    "cuisine": "Thai",
+    "location": "Velachery",
+    "capacity": 99,
+    "price_range": "budget",
+    "rating": 4.6,
+    "reservations": []
+  },
+  {
+    "id": 74,
+    "name": "The Grand Italian",
+    "cuisine": "Italian",
+    "location": "Anna Nagar",
+    "capacity": 82,
+    "price_range": "mid-range",
+    "rating": 4.2,
+    "reservations": []
+  },
+  {
+    "id": 75,
+    "name": "House of Flavor Chinese",
+    "cuisine": "Chinese",
+    "location": "OMR",
+    "capacity": 69,
+    "price_range": "premium",
+    "rating": 4.4,
+    "reservations": [
+      {
+        "customer_name": "Roy",
+        "date": "2026-04-21",
+        "time": "10:00",
+        "party_size": 53
+      }
+    ]
+  }
+]
